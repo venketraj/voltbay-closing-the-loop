@@ -1,0 +1,18 @@
+[
+ {"sku":"VB-ESP32","name":"ESP32 DevKit V1","price_inr":449,"stock":38,"warehouse":"A","category":"dev_board","logic_v":3.3,"notes":"Wi-Fi + Bluetooth. GPIO is 3.3 V only, not 5 V tolerant."},
+ {"sku":"VB-UNOR4","name":"Arduino Uno R4 Minima","price_inr":1690,"stock":12,"warehouse":"A","category":"dev_board","logic_v":5.0,"notes":"5 V logic, USB-C."},
+ {"sku":"VB-PI5-4G","name":"Rasberry Pi 5 (4 GB)","price_inr":6450,"stock":4,"warehouse":"B","category":"dev_board","logic_v":3.3,"notes":"Needs 5 V 5 A USB-C supply (VB-PSU27W)."},
+ {"sku":"VB-PICO2W","name":"Raspberry Pi Pico 2 W","price_inr":690,"stock":0,"warehouse":"B","category":"dev_board","logic_v":3.3,"notes":"Restock expected in 10 days."},
+ {"sku":"VB-DHT22","name":"DHT22 temperature and humidity sensor","price_inr":249,"stock":60,"warehouse":"A","category":"sensor","logic_v":3.3,"notes":"Works at 3.3 V or 5 V. Works with ESP32, Uno R4, Pi 5, Pico."},
+ {"sku":"VB-BME280","name":"BME280 pressure, temperature and humidity (I2C)","price_inr":329,"stock":25,"warehouse":"B","category":"sensor","logic_v":3.3,"notes":"3.3 V module. Use a level shifter with 5 V boards like Uno R4."},
+ {"sku":"VB-HCSR04","name":"HC-SR04 ultrasonic distance sensor","price_inr":89,"stock":120,"warehouse":"A","category":"sensor","logic_v":5.0,"notes":"5 V echo pin. With ESP32 or Pi, add a voltage divider on echo."},
+ {"sku":"VB-SG90","name":"SG90 micro servo","price_inr":129,"stock":75,"warehouse":"A","category":"module","logic_v":5.0,"notes":"Power from 5 V, signal works from 3.3 V boards."},
+ {"sku":"VB-OLED096","name":"0.96 inch OLED SSD1306 (I2C)","price_inr":219,"stock":40,"warehouse":"B","category":"module","logic_v":3.3,"notes":"Works at 3.3 V or 5 V."},
+ {"sku":"VB-RELAY1","name":"1-channel 5 V relay module","price_inr":79,"stock":90,"warehouse":"A","category":"module","logic_v":5.0,"notes":"Opto-isolated. Triggers from 3.3 V on most units."},
+ {"sku":"VB-TP4056","name":"TP4056 Li-ion charger (USB-C)","price_inr":39,"stock":200,"warehouse":"A","category":"module","logic_v":5.0,"notes":"For single 18650 cells."},
+ {"sku":"VB-18650","name":"18650 Li-ion cell 2600 mAh","price_inr":199,"stock":0,"warehouse":"B","category":"battery","logic_v":3.7,"notes":"Ships only within India by surface courier."},
+ {"sku":"VB-PSU27W","name":"27 W USB-C power supply for Pi 5","price_inr":1150,"stock":9,"warehouse":"B","category":"accessory","logic_v":5.0,"notes":"Official-spec 5 V 5 A."},
+ {"sku":"VB-USBC1M","name":"USB-C to USB-C cable 1 m","price_inr":149,"stock":300,"warehouse":"A","category":"cable","logic_v":0,"notes":"60 W, data + charge."},
+ {"sku":"VB-JUMP40","name":"Jumper wires 40-pack (M-M, M-F, F-F)","price_inr":99,"stock":150,"warehouse":"A","category":"cable","logic_v":0,"notes":""},
+ {"sku":"VB-BB830","name":"830-point breadboard","price_inr":119,"stock":80,"warehouse":"A","category":"accessory","logic_v":0,"notes":""}
+]

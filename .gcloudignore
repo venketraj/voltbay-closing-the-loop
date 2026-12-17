@@ -1,0 +1,9 @@
+# Never upload these to Google Cloud
+.env
+.venv/
+state/
+web/node_modules/
+__pycache__/
+.pytest_cache/
+tests/
+admin-key.txt

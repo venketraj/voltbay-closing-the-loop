@@ -1,0 +1,15 @@
+# secrets and local data: never commit
+.env
+.env.*
+!.env.example
+admin-key.txt
+state/
+recording/
+*.mp4
+*.mkv
+
+# tools
+.venv/
+__pycache__/
+.pytest_cache/
+web/node_modules/
